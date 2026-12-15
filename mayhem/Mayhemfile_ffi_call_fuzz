@@ -1,0 +1,11 @@
+project: savantenvs/libffi
+target: ffi_call_fuzz
+
+cmds:
+  - cmd: /mayhem/ffi_call_fuzz
+    libfuzzer: true
+    timeout: 5
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/ffi_call_fuzz/testsuite
