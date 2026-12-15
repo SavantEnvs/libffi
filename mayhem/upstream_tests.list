@@ -1,0 +1,440 @@
+testsuite/libffi.call/align_mixed.c
+testsuite/libffi.call/align_stdcall.c
+testsuite/libffi.call/arm_va_hfa_struct.c
+testsuite/libffi.call/bpo_38748.c
+testsuite/libffi.call/callback2.c
+testsuite/libffi.call/callback3.c
+testsuite/libffi.call/callback4.c
+testsuite/libffi.call/callback.c
+testsuite/libffi.call/closure_raw.c
+testsuite/libffi.call/closure_raw_struct.c
+testsuite/libffi.call/closure_thiscall_fastcall_pop.c
+testsuite/libffi.call/err_bad_size.c
+testsuite/libffi.call/err_bad_typedef.c
+testsuite/libffi.call/err_vector_unsupported.c
+testsuite/libffi.call/float1.c
+testsuite/libffi.call/float2.c
+testsuite/libffi.call/float3.c
+testsuite/libffi.call/float4.c
+testsuite/libffi.call/float.c
+testsuite/libffi.call/float_va.c
+testsuite/libffi.call/generic_offsets_laid_out.c
+testsuite/libffi.call/generic_raw_wide_args.c
+testsuite/libffi.call/generic_struct_nesting.c
+testsuite/libffi.call/i128-1.c
+testsuite/libffi.call/large_struct_by_value.c
+testsuite/libffi.call/longjmp.c
+testsuite/libffi.call/many2.c
+testsuite/libffi.call/many.c
+testsuite/libffi.call/many_double.c
+testsuite/libffi.call/many_large_structs.c
+testsuite/libffi.call/many_large_structs_i128.c
+testsuite/libffi.call/many_mixed.c
+testsuite/libffi.call/many_small_structs.c
+testsuite/libffi.call/negint.c
+testsuite/libffi.call/offsets.c
+testsuite/libffi.call/overread.c
+testsuite/libffi.call/plan.c
+testsuite/libffi.call/plan_mixed.c
+testsuite/libffi.call/plan_size.c
+testsuite/libffi.call/plan_spill.c
+testsuite/libffi.call/plan_struct.c
+testsuite/libffi.call/plan_var.c
+testsuite/libffi.call/ppc_darwin_aix_longdouble_f13.c
+testsuite/libffi.call/pr1172638.c
+testsuite/libffi.call/promotion.c
+testsuite/libffi.call/pyobjc_tc.c
+testsuite/libffi.call/raw_call.c
+testsuite/libffi.call/return_dbl1.c
+testsuite/libffi.call/return_dbl2.c
+testsuite/libffi.call/return_dbl.c
+testsuite/libffi.call/return_fl1.c
+testsuite/libffi.call/return_fl2.c
+testsuite/libffi.call/return_fl3.c
+testsuite/libffi.call/return_fl.c
+testsuite/libffi.call/return_ldl.c
+testsuite/libffi.call/return_ll1.c
+testsuite/libffi.call/return_ll.c
+testsuite/libffi.call/return_sc.c
+testsuite/libffi.call/return_sl.c
+testsuite/libffi.call/return_uc.c
+testsuite/libffi.call/return_ul.c
+testsuite/libffi.call/return_void.c
+testsuite/libffi.call/rv_la_misc_struct_dd_null_rvalue.c
+testsuite/libffi.call/rv_la_misc_struct_fi_result.c
+testsuite/libffi.call/s55.c
+testsuite/libffi.call/strlen2.c
+testsuite/libffi.call/strlen3.c
+testsuite/libffi.call/strlen4.c
+testsuite/libffi.call/strlen.c
+testsuite/libffi.call/struct10.c
+testsuite/libffi.call/struct1.c
+testsuite/libffi.call/struct2.c
+testsuite/libffi.call/struct3.c
+testsuite/libffi.call/struct4.c
+testsuite/libffi.call/struct5.c
+testsuite/libffi.call/struct6.c
+testsuite/libffi.call/struct7.c
+testsuite/libffi.call/struct8.c
+testsuite/libffi.call/struct9.c
+testsuite/libffi.call/struct_by_value_2.c
+testsuite/libffi.call/struct_by_value_3.c
+testsuite/libffi.call/struct_by_value_3f.c
+testsuite/libffi.call/struct_by_value_4.c
+testsuite/libffi.call/struct_by_value_4f.c
+testsuite/libffi.call/struct_by_value_big.c
+testsuite/libffi.call/struct_by_value_small.c
+testsuite/libffi.call/struct_double_spill.c
+testsuite/libffi.call/struct_int_float.c
+testsuite/libffi.call/struct_layout_order.c
+testsuite/libffi.call/struct_overaligned.c
+testsuite/libffi.call/struct_ret_discard.c
+testsuite/libffi.call/struct_return_2H.c
+testsuite/libffi.call/struct_return_8H.c
+testsuite/libffi.call/struct_stack_small.c
+testsuite/libffi.call/uninitialized.c
+testsuite/libffi.call/va_1.c
+testsuite/libffi.call/va_2.c
+testsuite/libffi.call/va_3.c
+testsuite/libffi.call/va_hfa_named_return.c
+testsuite/libffi.call/va_struct1.c
+testsuite/libffi.call/va_struct2.c
+testsuite/libffi.call/va_struct3.c
+testsuite/libffi.call/x32.c
+testsuite/libffi.call/x86_fastcall_after_int64.c
+testsuite/libffi.call/x86_nested_union_classify.c
+testsuite/libffi.call/x86_raw_closure_thiscall.c
+testsuite/libffi.call/x86_struct_return_nested.c
+testsuite/libffi.closures/arm_vfp_overflow_core.c
+testsuite/libffi.closures/closure_fn0.c
+testsuite/libffi.closures/closure_fn1.c
+testsuite/libffi.closures/closure_fn2.c
+testsuite/libffi.closures/closure_fn3.c
+testsuite/libffi.closures/closure_fn4.c
+testsuite/libffi.closures/closure_fn5.c
+testsuite/libffi.closures/closure_fn6.c
+testsuite/libffi.closures/closure_int128.c
+testsuite/libffi.closures/closure_loc_fn0.c
+testsuite/libffi.closures/closure_mmap_failure.c
+testsuite/libffi.closures/closure_simple.c
+testsuite/libffi.closures/closure_trampoline_table.c
+testsuite/libffi.closures/cls_1_1byte.c
+testsuite/libffi.closures/cls_12byte.c
+testsuite/libffi.closures/cls_16byte.c
+testsuite/libffi.closures/cls_18byte.c
+testsuite/libffi.closures/cls_19byte.c
+testsuite/libffi.closures/cls_20byte1.c
+testsuite/libffi.closures/cls_20byte.c
+testsuite/libffi.closures/cls_24byte.c
+testsuite/libffi.closures/cls_2byte.c
+testsuite/libffi.closures/cls_3_1byte.c
+testsuite/libffi.closures/cls_3byte1.c
+testsuite/libffi.closures/cls_3byte2.c
+testsuite/libffi.closures/cls_3float.c
+testsuite/libffi.closures/cls_4_1byte.c
+testsuite/libffi.closures/cls_4byte.c
+testsuite/libffi.closures/cls_5_1_byte.c
+testsuite/libffi.closures/cls_5byte.c
+testsuite/libffi.closures/cls_6_1_byte.c
+testsuite/libffi.closures/cls_64byte.c
+testsuite/libffi.closures/cls_6byte.c
+testsuite/libffi.closures/cls_7_1_byte.c
+testsuite/libffi.closures/cls_7byte.c
+testsuite/libffi.closures/cls_8byte.c
+testsuite/libffi.closures/cls_9byte1.c
+testsuite/libffi.closures/cls_9byte2.c
+testsuite/libffi.closures/cls_align_double.c
+testsuite/libffi.closures/cls_align_float.c
+testsuite/libffi.closures/cls_align_longdouble.c
+testsuite/libffi.closures/cls_align_longdouble_split2.c
+testsuite/libffi.closures/cls_align_longdouble_split.c
+testsuite/libffi.closures/cls_align_pointer.c
+testsuite/libffi.closures/cls_align_sint16.c
+testsuite/libffi.closures/cls_align_sint32.c
+testsuite/libffi.closures/cls_align_sint64.c
+testsuite/libffi.closures/cls_align_uint16.c
+testsuite/libffi.closures/cls_align_uint32.c
+testsuite/libffi.closures/cls_align_uint64.c
+testsuite/libffi.closures/cls_dbls_struct.c
+testsuite/libffi.closures/cls_double.c
+testsuite/libffi.closures/cls_double_va.c
+testsuite/libffi.closures/cls_float.c
+testsuite/libffi.closures/cls_longdouble.c
+testsuite/libffi.closures/cls_longdouble_va.c
+testsuite/libffi.closures/cls_many_mixed_args.c
+testsuite/libffi.closures/cls_many_mixed_float_double.c
+testsuite/libffi.closures/cls_multi_schar.c
+testsuite/libffi.closures/cls_multi_sshort.c
+testsuite/libffi.closures/cls_multi_sshortchar.c
+testsuite/libffi.closures/cls_multi_uchar.c
+testsuite/libffi.closures/cls_multi_ushort.c
+testsuite/libffi.closures/cls_multi_ushortchar.c
+testsuite/libffi.closures/cls_pointer.c
+testsuite/libffi.closures/cls_pointer_stack.c
+testsuite/libffi.closures/cls_schar.c
+testsuite/libffi.closures/cls_sint.c
+testsuite/libffi.closures/cls_sshort.c
+testsuite/libffi.closures/cls_struct_double_spill.c
+testsuite/libffi.closures/cls_struct_float_psave.c
+testsuite/libffi.closures/cls_struct_fp_return.c
+testsuite/libffi.closures/cls_struct_ld_return.c
+testsuite/libffi.closures/cls_struct_longdouble_hfa.c
+testsuite/libffi.closures/cls_struct_overaligned.c
+testsuite/libffi.closures/cls_struct_va1.c
+testsuite/libffi.closures/cls_uchar.c
+testsuite/libffi.closures/cls_uint.c
+testsuite/libffi.closures/cls_uint_va.c
+testsuite/libffi.closures/cls_ulonglong.c
+testsuite/libffi.closures/cls_ulong_va.c
+testsuite/libffi.closures/cls_ushort.c
+testsuite/libffi.closures/err_bad_abi.c
+testsuite/libffi.closures/generic_closefrom.c
+testsuite/libffi.closures/generic_dualmap_fork.c
+testsuite/libffi.closures/generic_dualmap_growth.c
+testsuite/libffi.closures/generic_fd_shortage.c
+testsuite/libffi.closures/generic_threads_segments.c
+testsuite/libffi.closures/huge_struct.c
+testsuite/libffi.closures/legacy1_nested_struct_ret.c
+testsuite/libffi.closures/legacy2_cls_mixed_small_args.c
+testsuite/libffi.closures/legacy2_small_struct_return.c
+testsuite/libffi.closures/mips_misc_cls_align_longdouble_odd.c
+testsuite/libffi.closures/nested_struct10.c
+testsuite/libffi.closures/nested_struct11.c
+testsuite/libffi.closures/nested_struct12.c
+testsuite/libffi.closures/nested_struct13.c
+testsuite/libffi.closures/nested_struct1.c
+testsuite/libffi.closures/nested_struct2.c
+testsuite/libffi.closures/nested_struct3.c
+testsuite/libffi.closures/nested_struct4.c
+testsuite/libffi.closures/nested_struct5.c
+testsuite/libffi.closures/nested_struct6.c
+testsuite/libffi.closures/nested_struct7.c
+testsuite/libffi.closures/nested_struct8.c
+testsuite/libffi.closures/nested_struct9.c
+testsuite/libffi.closures/nested_struct.c
+testsuite/libffi.closures/ppc_darwin_aix_nested_float_struct.c
+testsuite/libffi.closures/problem1.c
+testsuite/libffi.closures/rv_la_misc_cls_double_int_va.c
+testsuite/libffi.closures/single_entry_structs1.c
+testsuite/libffi.closures/single_entry_structs2.c
+testsuite/libffi.closures/single_entry_structs3.c
+testsuite/libffi.closures/stret_large2.c
+testsuite/libffi.closures/stret_large.c
+testsuite/libffi.closures/stret_medium2.c
+testsuite/libffi.closures/stret_medium.c
+testsuite/libffi.closures/testclosure.c
+testsuite/libffi.closures/x86_closure_int128_align.c
+testsuite/libffi.closures/x86_struct_float_padding.c
+testsuite/libffi.complex/cls_align_complex_double.c
+testsuite/libffi.complex/cls_align_complex_float.c
+testsuite/libffi.complex/cls_align_complex_longdouble.c
+testsuite/libffi.complex/cls_complex_double.c
+testsuite/libffi.complex/cls_complex_float.c
+testsuite/libffi.complex/cls_complex_int.c
+testsuite/libffi.complex/cls_complex_longdouble.c
+testsuite/libffi.complex/cls_complex_psave.c
+testsuite/libffi.complex/cls_complex_struct_double.c
+testsuite/libffi.complex/cls_complex_struct_float.c
+testsuite/libffi.complex/cls_complex_struct_longdouble.c
+testsuite/libffi.complex/cls_complex_va_double.c
+testsuite/libffi.complex/cls_complex_va_float.c
+testsuite/libffi.complex/cls_complex_va_longdouble.c
+testsuite/libffi.complex/complex_double.c
+testsuite/libffi.complex/complex_float.c
+testsuite/libffi.complex/complex_i128.c
+testsuite/libffi.complex/complex_int.c
+testsuite/libffi.complex/complex_int_small.c
+testsuite/libffi.complex/complex_last_reg.c
+testsuite/libffi.complex/complex_longdouble.c
+testsuite/libffi.complex/complex_regs_double.c
+testsuite/libffi.complex/complex_regs_float.c
+testsuite/libffi.complex/complex_regs_longdouble.c
+testsuite/libffi.complex/many_complex_double.c
+testsuite/libffi.complex/many_complex_float.c
+testsuite/libffi.complex/many_complex_longdouble.c
+testsuite/libffi.complex/return_complex1_double.c
+testsuite/libffi.complex/return_complex1_float.c
+testsuite/libffi.complex/return_complex1_longdouble.c
+testsuite/libffi.complex/return_complex2_double.c
+testsuite/libffi.complex/return_complex2_float.c
+testsuite/libffi.complex/return_complex2_longdouble.c
+testsuite/libffi.complex/return_complex_double.c
+testsuite/libffi.complex/return_complex_float.c
+testsuite/libffi.complex/return_complex_longdouble.c
+testsuite/libffi.vector/cls_vector.c
+testsuite/libffi.vector/vector_args_spill.c
+testsuite/libffi.vector/vector_double2.c
+testsuite/libffi.vector/vector_double4.c
+testsuite/libffi.vector/vector_float32x2.c
+testsuite/libffi.vector/vector_float32x4.c
+testsuite/libffi.vector/vector_hva.c
+testsuite/libffi.vector/vector_int32x4.c
+testsuite/libffi.vector/vector_unsupported_abi.c
+testsuite/libffi.vector/vector_validate.c
+testsuite/libffi.vector/vector_vec3.c
+testsuite/libffi.go/aa-direct.c
+testsuite/libffi.go/closure1.c
+testsuite/libffi.threads/tsan.c
+testsuite/libffi.closures/unwindtest.cc
+testsuite/libffi.closures/unwindtest_ffi_call.cc
+testsuite/libffi.bhaible/test-call.c -DDGTEST=1
+testsuite/libffi.bhaible/test-call.c -DDGTEST=2
+testsuite/libffi.bhaible/test-call.c -DDGTEST=3
+testsuite/libffi.bhaible/test-call.c -DDGTEST=4
+testsuite/libffi.bhaible/test-call.c -DDGTEST=5
+testsuite/libffi.bhaible/test-call.c -DDGTEST=6
+testsuite/libffi.bhaible/test-call.c -DDGTEST=7
+testsuite/libffi.bhaible/test-call.c -DDGTEST=8
+testsuite/libffi.bhaible/test-call.c -DDGTEST=9
+testsuite/libffi.bhaible/test-call.c -DDGTEST=10
+testsuite/libffi.bhaible/test-call.c -DDGTEST=11
+testsuite/libffi.bhaible/test-call.c -DDGTEST=12
+testsuite/libffi.bhaible/test-call.c -DDGTEST=13
+testsuite/libffi.bhaible/test-call.c -DDGTEST=14
+testsuite/libffi.bhaible/test-call.c -DDGTEST=15
+testsuite/libffi.bhaible/test-call.c -DDGTEST=16
+testsuite/libffi.bhaible/test-call.c -DDGTEST=17
+testsuite/libffi.bhaible/test-call.c -DDGTEST=18
+testsuite/libffi.bhaible/test-call.c -DDGTEST=19
+testsuite/libffi.bhaible/test-call.c -DDGTEST=20
+testsuite/libffi.bhaible/test-call.c -DDGTEST=21
+testsuite/libffi.bhaible/test-call.c -DDGTEST=22
+testsuite/libffi.bhaible/test-call.c -DDGTEST=23
+testsuite/libffi.bhaible/test-call.c -DDGTEST=24
+testsuite/libffi.bhaible/test-call.c -DDGTEST=25
+testsuite/libffi.bhaible/test-call.c -DDGTEST=26
+testsuite/libffi.bhaible/test-call.c -DDGTEST=27
+testsuite/libffi.bhaible/test-call.c -DDGTEST=28
+testsuite/libffi.bhaible/test-call.c -DDGTEST=29
+testsuite/libffi.bhaible/test-call.c -DDGTEST=30
+testsuite/libffi.bhaible/test-call.c -DDGTEST=31
+testsuite/libffi.bhaible/test-call.c -DDGTEST=32
+testsuite/libffi.bhaible/test-call.c -DDGTEST=33
+testsuite/libffi.bhaible/test-call.c -DDGTEST=34
+testsuite/libffi.bhaible/test-call.c -DDGTEST=35
+testsuite/libffi.bhaible/test-call.c -DDGTEST=36
+testsuite/libffi.bhaible/test-call.c -DDGTEST=37
+testsuite/libffi.bhaible/test-call.c -DDGTEST=38
+testsuite/libffi.bhaible/test-call.c -DDGTEST=39
+testsuite/libffi.bhaible/test-call.c -DDGTEST=40
+testsuite/libffi.bhaible/test-call.c -DDGTEST=41
+testsuite/libffi.bhaible/test-call.c -DDGTEST=42
+testsuite/libffi.bhaible/test-call.c -DDGTEST=43
+testsuite/libffi.bhaible/test-call.c -DDGTEST=44
+testsuite/libffi.bhaible/test-call.c -DDGTEST=45
+testsuite/libffi.bhaible/test-call.c -DDGTEST=46
+testsuite/libffi.bhaible/test-call.c -DDGTEST=47
+testsuite/libffi.bhaible/test-call.c -DDGTEST=48
+testsuite/libffi.bhaible/test-call.c -DDGTEST=49
+testsuite/libffi.bhaible/test-call.c -DDGTEST=50
+testsuite/libffi.bhaible/test-call.c -DDGTEST=51
+testsuite/libffi.bhaible/test-call.c -DDGTEST=52
+testsuite/libffi.bhaible/test-call.c -DDGTEST=53
+testsuite/libffi.bhaible/test-call.c -DDGTEST=54
+testsuite/libffi.bhaible/test-call.c -DDGTEST=55
+testsuite/libffi.bhaible/test-call.c -DDGTEST=56
+testsuite/libffi.bhaible/test-call.c -DDGTEST=57
+testsuite/libffi.bhaible/test-call.c -DDGTEST=58
+testsuite/libffi.bhaible/test-call.c -DDGTEST=59
+testsuite/libffi.bhaible/test-call.c -DDGTEST=60
+testsuite/libffi.bhaible/test-call.c -DDGTEST=61
+testsuite/libffi.bhaible/test-call.c -DDGTEST=62
+testsuite/libffi.bhaible/test-call.c -DDGTEST=63
+testsuite/libffi.bhaible/test-call.c -DDGTEST=64
+testsuite/libffi.bhaible/test-call.c -DDGTEST=65
+testsuite/libffi.bhaible/test-call.c -DDGTEST=66
+testsuite/libffi.bhaible/test-call.c -DDGTEST=67
+testsuite/libffi.bhaible/test-call.c -DDGTEST=68
+testsuite/libffi.bhaible/test-call.c -DDGTEST=69
+testsuite/libffi.bhaible/test-call.c -DDGTEST=70
+testsuite/libffi.bhaible/test-call.c -DDGTEST=71
+testsuite/libffi.bhaible/test-call.c -DDGTEST=72
+testsuite/libffi.bhaible/test-call.c -DDGTEST=73
+testsuite/libffi.bhaible/test-call.c -DDGTEST=74
+testsuite/libffi.bhaible/test-call.c -DDGTEST=75
+testsuite/libffi.bhaible/test-call.c -DDGTEST=76
+testsuite/libffi.bhaible/test-call.c -DDGTEST=77
+testsuite/libffi.bhaible/test-call.c -DDGTEST=78
+testsuite/libffi.bhaible/test-call.c -DDGTEST=79
+testsuite/libffi.bhaible/test-call.c -DDGTEST=80
+testsuite/libffi.bhaible/test-call.c -DDGTEST=81
+testsuite/libffi.bhaible/test-callback.c -DDGTEST=1
+testsuite/libffi.bhaible/test-callback.c -DDGTEST=2
+testsuite/libffi.bhaible/test-callback.c -DDGTEST=3
+testsuite/libffi.bhaible/test-callback.c -DDGTEST=4
+testsuite/libffi.bhaible/test-callback.c -DDGTEST=5
+testsuite/libffi.bhaible/test-callback.c -DDGTEST=6
+testsuite/libffi.bhaible/test-callback.c -DDGTEST=7
+testsuite/libffi.bhaible/test-callback.c -DDGTEST=8
+testsuite/libffi.bhaible/test-callback.c -DDGTEST=9
+testsuite/libffi.bhaible/test-callback.c -DDGTEST=10
+testsuite/libffi.bhaible/test-callback.c -DDGTEST=11
+testsuite/libffi.bhaible/test-callback.c -DDGTEST=12
+testsuite/libffi.bhaible/test-callback.c -DDGTEST=13
+testsuite/libffi.bhaible/test-callback.c -DDGTEST=14
+testsuite/libffi.bhaible/test-callback.c -DDGTEST=15
+testsuite/libffi.bhaible/test-callback.c -DDGTEST=16
+testsuite/libffi.bhaible/test-callback.c -DDGTEST=17
+testsuite/libffi.bhaible/test-callback.c -DDGTEST=18
+testsuite/libffi.bhaible/test-callback.c -DDGTEST=19
+testsuite/libffi.bhaible/test-callback.c -DDGTEST=20
+testsuite/libffi.bhaible/test-callback.c -DDGTEST=21
+testsuite/libffi.bhaible/test-callback.c -DDGTEST=22
+testsuite/libffi.bhaible/test-callback.c -DDGTEST=23
+testsuite/libffi.bhaible/test-callback.c -DDGTEST=24
+testsuite/libffi.bhaible/test-callback.c -DDGTEST=25
+testsuite/libffi.bhaible/test-callback.c -DDGTEST=26
+testsuite/libffi.bhaible/test-callback.c -DDGTEST=27
+testsuite/libffi.bhaible/test-callback.c -DDGTEST=28
+testsuite/libffi.bhaible/test-callback.c -DDGTEST=29
+testsuite/libffi.bhaible/test-callback.c -DDGTEST=30
+testsuite/libffi.bhaible/test-callback.c -DDGTEST=31
+testsuite/libffi.bhaible/test-callback.c -DDGTEST=32
+testsuite/libffi.bhaible/test-callback.c -DDGTEST=33
+testsuite/libffi.bhaible/test-callback.c -DDGTEST=34
+testsuite/libffi.bhaible/test-callback.c -DDGTEST=35
+testsuite/libffi.bhaible/test-callback.c -DDGTEST=36
+testsuite/libffi.bhaible/test-callback.c -DDGTEST=37
+testsuite/libffi.bhaible/test-callback.c -DDGTEST=38
+testsuite/libffi.bhaible/test-callback.c -DDGTEST=39
+testsuite/libffi.bhaible/test-callback.c -DDGTEST=40
+testsuite/libffi.bhaible/test-callback.c -DDGTEST=41
+testsuite/libffi.bhaible/test-callback.c -DDGTEST=42
+testsuite/libffi.bhaible/test-callback.c -DDGTEST=43
+testsuite/libffi.bhaible/test-callback.c -DDGTEST=44
+testsuite/libffi.bhaible/test-callback.c -DDGTEST=45
+testsuite/libffi.bhaible/test-callback.c -DDGTEST=46
+testsuite/libffi.bhaible/test-callback.c -DDGTEST=47
+testsuite/libffi.bhaible/test-callback.c -DDGTEST=48
+testsuite/libffi.bhaible/test-callback.c -DDGTEST=49
+testsuite/libffi.bhaible/test-callback.c -DDGTEST=50
+testsuite/libffi.bhaible/test-callback.c -DDGTEST=51
+testsuite/libffi.bhaible/test-callback.c -DDGTEST=52
+testsuite/libffi.bhaible/test-callback.c -DDGTEST=53
+testsuite/libffi.bhaible/test-callback.c -DDGTEST=54
+testsuite/libffi.bhaible/test-callback.c -DDGTEST=55
+testsuite/libffi.bhaible/test-callback.c -DDGTEST=56
+testsuite/libffi.bhaible/test-callback.c -DDGTEST=57
+testsuite/libffi.bhaible/test-callback.c -DDGTEST=58
+testsuite/libffi.bhaible/test-callback.c -DDGTEST=59
+testsuite/libffi.bhaible/test-callback.c -DDGTEST=60
+testsuite/libffi.bhaible/test-callback.c -DDGTEST=61
+testsuite/libffi.bhaible/test-callback.c -DDGTEST=62
+testsuite/libffi.bhaible/test-callback.c -DDGTEST=63
+testsuite/libffi.bhaible/test-callback.c -DDGTEST=64
+testsuite/libffi.bhaible/test-callback.c -DDGTEST=65
+testsuite/libffi.bhaible/test-callback.c -DDGTEST=66
+testsuite/libffi.bhaible/test-callback.c -DDGTEST=67
+testsuite/libffi.bhaible/test-callback.c -DDGTEST=68
+testsuite/libffi.bhaible/test-callback.c -DDGTEST=69
+testsuite/libffi.bhaible/test-callback.c -DDGTEST=70
+testsuite/libffi.bhaible/test-callback.c -DDGTEST=71
+testsuite/libffi.bhaible/test-callback.c -DDGTEST=72
+testsuite/libffi.bhaible/test-callback.c -DDGTEST=73
+testsuite/libffi.bhaible/test-callback.c -DDGTEST=74
+testsuite/libffi.bhaible/test-callback.c -DDGTEST=75
+testsuite/libffi.bhaible/test-callback.c -DDGTEST=76
+testsuite/libffi.bhaible/test-callback.c -DDGTEST=77
+testsuite/libffi.bhaible/test-callback.c -DDGTEST=78
+testsuite/libffi.bhaible/test-callback.c -DDGTEST=79
+testsuite/libffi.bhaible/test-callback.c -DDGTEST=80
